@@ -1,13 +1,13 @@
- # 👋 Hi, I'm Ponsik!
+ #  Hi, I'm Ponsik!
 
-  ## 🚀 FullStack Developer | Java/Spring + Python/FastAPI + AI
+  ##  FullStack Developer | Java/Spring + Python/FastAPI + AI
 
-  ### 💼 Tech Stack:
+  ###  Tech Stack:
 
-  **Backend:** ☕ Java (Spring Boot) • 🐍 Python (FastAPI) • PostgreSQL • Redis • Kafka
-  **Frontend:** ⚛️ React • TypeScript • Next.js
-  **AI/ML:** 🤖 OpenAI, Claude APIs • LangChain • RAG • Local models (Whisper, Qwen)
-  **DevOps:** 🐳 Docker • CI/CD • VPS deployment
+  **Backend:**  Java (Spring Boot) •  Python (FastAPI) • PostgreSQL • Redis • Kafka
+  **Frontend:**  React • TypeScript • Next.js
+  **AI/ML:**  OpenAI, Claude APIs • LangChain • RAG • Local models (Whisper, Qwen)
+  **DevOps:**  Docker • CI/CD • VPS deployment
 
   ---
 
@@ -21,12 +21,14 @@
 
   ---
 
-  ### 🔥 What I Do:
+  ###  What I Do:
 
-  - 📱 Building **Telegram mini-apps** with AI integrations
-  - 🤖 **RAG systems** for document analysis
-  - 💻 **FullStack apps** (FastAPI + React + LLM APIs)
-  - 🧪 Deploying **local LLM models** on production
+  -  Creating backend-infra for Java SpringBoot applications
+  -  Working with SQL/noSQL data 
+  -  Building **Telegram mini-apps** with AI integrations
+  -  **RAG systems** for document analysis
+  -  **FullStack apps** (FastAPI + React + LLM APIs)
+  -  Working with **local and API LLM models** on production
 
   ---
 
