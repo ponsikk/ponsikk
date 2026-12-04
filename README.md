@@ -14,11 +14,11 @@ I build enterprise applications with Python, FastAPI, Java, Spring Boot, React, 
 | Area | Technologies |
 | :--- | :--- |
 | **Backend** | **Python** · **FastAPI** · **Java** · **Spring Boot** · Django · Pydantic · SQLAlchemy · asyncpg · Alembic · REST · gRPC · WebSocket |
-| **Data & Messaging** | **PostgreSQL** · **Redis** · **Kafka** · **RabbitMQ** · Valkey · ARQ · Celery |
+| **Data & Messaging** | **PostgreSQL** · MySQL · MongoDB · **Redis** · **Kafka** · **RabbitMQ** · Valkey · ARQ · Celery |
 | **Applied AI** | **LLMs** · **RAG** · **Qdrant** · Embeddings · OpenRouter · Gemini · Claude · Whisper · faster-whisper · OCR · Computer Vision · Prompt Engineering · Structured Outputs |
 | **Frontend** | **React** · **TypeScript** · Next.js · Vite · Tailwind CSS · shadcn/ui · TanStack Query · Zustand · Framer Motion · Recharts |
 | **Mobile** | **Kotlin** · Jetpack Compose · Room · Capacitor |
-| **Infrastructure** | **Docker** · Docker Compose · GitHub Actions · GitLab CI · Nginx · HAProxy · MinIO / S3 |
+| **Infrastructure** | **Docker** · **Kubernetes** · Docker Compose · Portainer · GitHub Actions · GitLab CI · Nginx · HAProxy · MinIO / S3 |
 | **Testing & Tooling** | **pytest** · **Playwright** · Vitest · Ruff · mypy |
 | **Integrations** | **Planfix** · **Telegram** · MAX · Google Sheets · Apps Script · LLM APIs · S3-compatible storage · SMTP · SMB |
 
