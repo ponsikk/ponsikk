@@ -20,7 +20,7 @@ I build enterprise applications with Python, FastAPI, Java, Spring Boot, React, 
 | **Mobile** | **Kotlin** · Jetpack Compose · Room · Capacitor |
 | **Infrastructure** | **Docker** · Docker Compose · GitHub Actions · GitLab CI · Nginx · HAProxy · MinIO / S3 |
 | **Testing & Tooling** | **pytest** · **Playwright** · Vitest · Ruff · mypy |
-| **Integrations** | **Planfix** · **Telegram** · MAX · Google Sheets · Apps Script · ConsultantPlus · Garant · SMTP · SMB |
+| **Integrations** | **Planfix** · **Telegram** · MAX · Google Sheets · Apps Script · LLM APIs · S3-compatible storage · SMTP · SMB |
 
 ## Connect
 
