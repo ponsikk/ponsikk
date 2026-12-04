@@ -15,7 +15,7 @@ I build enterprise applications with Python, FastAPI, Java, Spring Boot, React, 
 | :--- | :--- |
 | **Backend** | **Python** · **FastAPI** · **Java** · **Spring Boot** · Django · Pydantic · SQLAlchemy · asyncpg · Alembic · REST · gRPC · WebSocket |
 | **Data & Messaging** | **PostgreSQL** · MySQL · MongoDB · **Redis** · **Kafka** · **RabbitMQ** · Valkey · ARQ · Celery |
-| **Applied AI** | **LLMs** · **RAG** · **Qdrant** · Embeddings · OpenRouter · Gemini · Claude · Whisper · faster-whisper · OCR · Computer Vision · Prompt Engineering · Structured Outputs |
+| **Applied AI** | **LLMs** · **RAG** · **Qdrant** · **LangGraph** · **LangChain** · Embeddings · OpenRouter · Gemini · Claude · Whisper · faster-whisper · OCR · Computer Vision · Prompt Engineering · Structured Outputs |
 | **Frontend** | **React** · **TypeScript** · Next.js · Vite · Tailwind CSS · shadcn/ui · TanStack Query · Zustand · Framer Motion · Recharts |
 | **Mobile** | **Kotlin** · Jetpack Compose · Room · Capacitor |
 | **Infrastructure** | **Docker** · **Kubernetes** · Docker Compose · Portainer · GitHub Actions · GitLab CI · Nginx · HAProxy · MinIO / S3 |
